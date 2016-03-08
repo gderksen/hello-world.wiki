@@ -6,6 +6,8 @@ It seems to have **everything** I need.
 
 `
 void main() {
+
  printf("Hello world\n");
+
 }
 `
